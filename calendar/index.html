@@ -161,33 +161,23 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-11-25（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-01（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-11-25 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-01 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '11-27', week: '本周五', wk: 1, events: [
-    { co: '沃尔玛', tk: 'WMT', link: '../WMT/沃尔玛_研究.html#tracker', status: 'pending',
-      title: '假日季销售（黑五/网一 2026-11-27~30）',
-      desc: 'FY27Q3 已年内第三次上调全年指引（EPS $2.84-2.89），但 Q4 隐含 EPS $0.73-0.78 低于共识 $0.79、营业利润增速仅 +4%~6%；假日季客流、电商履约与会员数据是 Q4 兑现的第一手证据。',
-      metrics: ['黑五/网一客流与电商增速', '美国同店 vs +2.9%', 'Q4 EPS $0.73-0.78 是否上修'] },
-  ]},
-  { date: '12-01', week: '下周二', wk: 1, events: [
+  { date: '12-01', week: '本周二', wk: 1, events: [
     { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', status: 'pending',
       title: 'UBS 全球科技与 AI 大会（美东 12-01 13:35，Jeff Clarke）',
-      desc: 'FY27Q3 财报后首场公开问答；核验 FY28 增速与利润率口径、AI 订单/积压 $1,323 亿转化节奏、内存对冲比例与 CSG 利润率下滑路径。',
+      desc: 'FY27Q3 财报后首场公开问答；核验 FY28 增速与利润率口径、AI 订单/积压 $1,323 亿转化节奏、内存对冲比例与 CSG 利润率下滑路径。会议于美东 12-01 下午举行，结果待会后核对。',
       metrics: ['FY28 增速与利润率口径', 'AI 订单转化 / 积压消化', '内存对冲比例', 'CSG 利润率是否守住 6%'] },
     { co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker', status: 'pending',
-      title: 'FY3Q27 财报（预计披露日 2026-12-01）',
-      desc: 'Q3 指引兑现度与是否再上修 FY27/FY28 全年；互连 +70%、定制 FY28 翻倍的两年路径验证，前十大客户占 82% 的容错空间。',
-      metrics: ['营收 vs Q3 指引', '数据中心 / 互连增速', 'FY27/FY28 指引是否上修'] },
-    { co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker', status: 'pending',
-      title: '新任 CEO Anil Chakravarthy 交接生效（2026-12-01）',
-      desc: '内部人接任、Narayen 转任执行董事长；首场公开口径将验证 Freemium / Firefly 平台化战略是否延续，并为 12-09 FY26Q4 财报与 FY27 指引定调。',
-      metrics: ['战略口径是否延续', 'Freemium 转化披露', 'FY27 指引前置信号'] },
+      title: 'FY3Q27 财报（美东 12-01 盘后 / 北京 12-02 凌晨）',
+      desc: '公司 IR 确认 12-01 盘后发布、13:30 PST 电话会；Q3 指引营收 $31.5 亿 ±2%（中值）、Non-GAAP 毛利率 57.5%-58.5%、Non-GAAP EPS $1.10 ±$0.05。重点看 Q3 兑现度、Q4 指引（市场预期约 $37.3-37.4 亿）与 FY27/FY28 全年是否再上修。',
+      metrics: ['营收 vs $31.5 亿 ±2%', 'Non-GAAP 毛利率 57.5%-58.5% / EPS $1.10', 'Q4 指引 vs ~$37.3 亿共识', 'FY27/FY28 是否再上修'] },
   ]},
   { date: '12-02', week: '下周三', wk: 2, events: [
     { co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker', status: 'pending',
@@ -230,6 +220,14 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-01', co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker',
+    title: '新任 CEO Anil Chakravarthy 交接生效（2026-12-01）',
+    result: '公司 IR 与 SEC 8-K 确认，Anil Chakravarthy 于 2026-12-01 起任总裁兼 CEO 并加入董事会；Shantanu Narayen 同日转任执行董事长。过渡属内部接任，战略连续性预期较高；市场关注点转向 12-09 FY26Q4 财报与 FY27 指引中的 Freemium/AI-first 口径。',
+    metrics: ['CEO 交接按期生效（12-01）', 'Narayen 转任执行董事长', 'FY26Q4/FY27 指引口径（12-09）'] },
+  { date: '11-27~30', co: '沃尔玛', tk: 'WMT', link: '../WMT/沃尔玛_研究.html#tracker',
+    title: '假日季销售窗口（黑五/网一 2026-11-27~30）',
+    result: '窗口已过，官方未披露独立黑五/网一销售额。公开信号：公司 11-19 Q3 财报称对假日季“看好”、Q4 指引隐含销售 +4.5%~5.5% / EPS $0.73-0.78；11-27 线下客流有早到店与重点品类热销报道，第三方数据显示全美黑五门店客流同比下滑、线上销售增长，Walmart 大卖场客流相对稳健。结论：窗口过但缺官方量化，待 FY27Q4 财报（2027 年初）验证。',
+    metrics: ['官方未披露独立窗口销售额', 'Q4 指引：销售 +4.5%~5.5% / EPS $0.73-0.78', '第三方：线下客流承压、线上增长'] },
   { date: '11-24', co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker',
     title: 'FY27Q3 财报（美东 11-24 盘后 / 北京 11-25 凌晨）',
     result: '营收 <strong>$549.37 亿</strong>（+103%，超指引 $490 亿 ±5 亿约 12%）、Non-GAAP EPS <strong>$9.45</strong>（+265%，超指引 $6.50 ±0.10 约 45%）、GAAP EPS $8.82（+287%）、营业利润 $74.42 亿（+251%）、毛利率约 21.0%；AI 服务器 $220 亿（+291%）、新增订单 $602 亿、积压 <strong>$1,323 亿</strong>（Q2 为 950 亿）；ISG 营收 $420 亿（+198%）、营业利润 $71 亿（+308%）、利润率 <strong>17.0%</strong>，CSG $129 亿（+3%）但营业利润 $7.04 亿（-6%）。Q3 经营现金流 $44.59 亿（+280%）、股东回报 $49 亿、新增 <strong>$250 亿回购授权</strong>。FY27 指引再上调至营收 <strong>$2,020 亿</strong>（+78%）、AI <strong>$780 亿</strong>、Non-GAAP EPS <strong>$29.68</strong>；Q4 指引 $563 亿 / EPS $8.40。iFinD 11-24 收 <strong>$295.28（-11.83%）</strong>、快照仍为 H1 口径（pe_ttm 16.5x、未收录 Q3），以公司 IR 为准；按新指引前瞻 PE 约 10x，维持买入。',
