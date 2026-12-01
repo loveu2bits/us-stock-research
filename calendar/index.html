@@ -161,37 +161,27 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-01（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-02（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-01 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-02 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-01', week: '本周二', wk: 1, events: [
-    { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', status: 'pending',
-      title: 'UBS 全球科技与 AI 大会（美东 12-01 13:35，Jeff Clarke）',
-      desc: 'FY27Q3 财报后首场公开问答；核验 FY28 增速与利润率口径、AI 订单/积压 $1,323 亿转化节奏、内存对冲比例与 CSG 利润率下滑路径。会议于美东 12-01 下午举行，结果待会后核对。',
-      metrics: ['FY28 增速与利润率口径', 'AI 订单转化 / 积压消化', '内存对冲比例', 'CSG 利润率是否守住 6%'] },
-    { co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker', status: 'pending',
-      title: 'FY3Q27 财报（美东 12-01 盘后 / 北京 12-02 凌晨）',
-      desc: '公司 IR 确认 12-01 盘后发布、13:30 PST 电话会；Q3 指引营收 $31.5 亿 ±2%（中值）、Non-GAAP 毛利率 57.5%-58.5%、Non-GAAP EPS $1.10 ±$0.05。重点看 Q3 兑现度、Q4 指引（市场预期约 $37.3-37.4 亿）与 FY27/FY28 全年是否再上修。',
-      metrics: ['营收 vs $31.5 亿 ±2%', 'Non-GAAP 毛利率 57.5%-58.5% / EPS $1.10', 'Q4 指引 vs ~$37.3 亿共识', 'FY27/FY28 是否再上修'] },
-  ]},
-  { date: '12-02', week: '下周三', wk: 2, events: [
+  { date: '12-02', week: '本周三', wk: 1, events: [
     { co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker', status: 'pending',
       title: 'F3Q27 财报（iFinD 预计披露日 2026-12-02）',
       desc: 'Q2 营收 $113.5 亿（固定汇率 +11%）超指引上限、全年上调至 $461-464 亿；Q3 指引 cRPO 约 +14%（固定汇率）是有机再加速斜率的首验，Agentforce ARR $15 亿与 AWU 环比 +97% 的延续性同步核对。',
       metrics: ['营收 / cRPO ~+14%', '有机增速与 FY27 指引 $461-464 亿', 'Agentforce ARR / AWU'] },
   ]},
-  { date: '12-08', week: '两周后', wk: 2, events: [
+  { date: '12-08', week: '下周二', wk: 1, events: [
     { co: '新思科技', tk: 'SNPS', link: '../SNPS/新思科技_研究.html#tracker', status: 'pending',
       title: 'FY26Q4 财报（iFinD 预计披露日 2026-12-08）',
       desc: '投资者日首次给出的 FY27 指引（营收 $111.5 亿 / Non-GAAP 营业利润率 44% / EPS $19.08）迎第一次财务兑现；核心看 EDA 有机增速能否从 Q3 的 +8.5% 提至双位数下限（≥13%），另核对 Design IP 连续三季改善与 AWS 10 亿美元 AOIP 节奏。',
       metrics: ['EDA 有机增速 vs +8.5% / ≥13%', 'FY27 指引 $111.5 亿 / EPS $19.08', 'Design IP · AOIP 进展'] },
   ]},
-  { date: '12-09', week: '两周后（周三）', wk: 2, events: [
+  { date: '12-09', week: '下周三', wk: 2, events: [
     { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', status: 'pending',
       title: 'Barclays 2026 全球科技大会（美东 12-09 13:30，David Kennedy）',
       desc: 'Q3 后第二场公开问答，与 12-01 UBS 窗口交叉核验；重点看 FY27Q4 指引 $563 亿 / Non-GAAP EPS $8.40 的兑现把握、FY28 首年指引口径与 Vera Rubin 量产节奏。',
@@ -205,6 +195,18 @@ const DAYS = [
       desc: 'Q4 指引营收 $68.0-68.5 亿（中值略低于共识）；FY26 指引营收 $265.76-266.26 亿 / Non-GAAP EPS $24.45-24.50。新帅 12-01 上任后首份财报，FY27 指引的「预期重置」是决定性验证点。',
       metrics: ['营收 vs $68.0-68.5 亿', 'FY26 EPS $24.45-24.50', 'FY27 指引 / 预期重置', 'AI-first ARR +150%+ 延续'] },
   ]},
+  { date: '12-10', week: '下周四', wk: 2, events: [
+    { co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker', status: 'pending',
+      title: 'FY2027 Q1 财报（iFinD 预计披露日 2026-12-10）',
+      desc: '检验核心同店在会费提价基数退出后的真实增速（9 月单月核心同店 +7.6%），以及 FY27 capex 约 $75 亿执行、33 家开店节奏；假日季前消费动能与关税退款再投资效果同步观察。',
+      metrics: ['核心同店增速 vs 6%+ 区间', 'FY27 capex ~$75 亿 / 33 家开店', '会员费剔除提价基数后增速'] },
+  ]},
+  { date: '12-14', week: '两周后（周一）', wk: 2, events: [
+    { co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker', status: 'pending',
+      title: 'FY2027 Q2 财报（iFinD 预计披露日 2026-12-14）',
+      desc: '投资者日（10-28）后首个季度计分点：OCI 增速能否维持 100%+、FY27 capex/FCF 缺口是否守住指引；FY28H2 FCF 转正与 FY29 FCF $300 亿+ 路径的早期信号。',
+      metrics: ['OCI 增速 vs 100%+', 'capex / FCF 缺口 vs 指引', 'RPO 与订单转化'] },
+  ]},
   { date: '窗口内待定', week: '时间未公布，两周内可能落地', tbd: true, events: [
     { co: 'Spotify', tk: 'SPOT', link: '../SPOT/Spotify_研究.html#tracker', status: 'pending',
       title: 'Audiobooks+ 新套餐 + Family / Student 新计划（原 8~9 月，已顺延至 2026 下半年）',
@@ -214,12 +216,20 @@ const DAYS = [
 ];
 
 const NEXT = [
-  { co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker', text: 'FY27Q2 财报（2026-12 中旬）——投资者日（2026-10-28）后，续盯毛利率路径、FCF 转正时间表与 Vera Rubin 交付节奏' },
-  { co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker', text: 'FY2027 Q1 财报（2026-12 中旬）——FY27 capex $75 亿执行、33 家开店节奏、会员费剔除提价基数后的真实增速；9 月核心同店 +7.6% 已回到 6%+，下一高频验证点是 10 月销售数据（2026-11 上旬）' },
+  { co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker', text: 'FY4Q27 财报（预计 2027-03 上旬）——Q4 指引 $39 亿 / Non-GAAP 毛利率 59%-60% 兑现、FY28 ~$220 亿路径与 Lumentum 交易交割进展' },
+  { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', text: 'FY27Q4 财报（预计 2027-02 下旬）——首给 FY28 指引，Q4 营收 $563 亿 / Non-GAAP EPS $8.40 兑现度与 Vera Rubin 量产节奏' },
 ];
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-01', co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker',
+    title: 'FY3Q27 财报（美东 12-01 盘后 / 北京 12-02 凌晨）',
+    result: '营收 <strong>$31.55 亿</strong>（+52% y/y、+15% q/q，略超指引中值 $31.5 亿）、数据中心 $26.50 亿（+75%）、Non-GAAP 毛利率 58.4%（指引 57.5%-58.5%）、Non-GAAP EPS <strong>$1.11</strong>（超共识约 $1.04）；Q4 指引营收 <strong>$39 亿 ±5%</strong>（远超约 $37.3 亿共识）、Non-GAAP EPS $1.47、Non-GAAP 毛利率 59.0%-60.0%；FY28 营收上调至约 <strong>$220 亿</strong>（+80%，较 10-06 投资者日再提约 $20 亿）。iFinD 9M 营收 $83.12 亿 / 归母 $10.36 亿 / 毛利率 52.7%（GAAP），Q3 经营现金流 $7.76 亿创纪录；财报后盘后约 -0.6%（预期已高，叠加 11-01 Lumentum 全股票收购的稀释与监管担忧）。',
+    metrics: ['营收 $31.55 亿 / +52%', 'Non-GAAP 毛利率 58.4% / EPS $1.11', 'Q4 指引 $39 亿 vs ~$37.3 亿', 'FY28 营收 ~$220 亿 / +80%'] },
+  { date: '12-01', co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker',
+    title: 'UBS 全球科技与 AI 大会（美东 12-01 13:35，Jeff Clarke）',
+    result: 'FY27Q3 后首场公开问答：Jeff Clarke 重申 Q3 营收 $549 亿（+103%）、ISG $420 亿（+198%）、AI $220 亿（+291%）、服务器 +235%、存储 +24%；单季 AI 订单 $602 亿（连续两季），过去四季累计 $1,800 亿，订单转化周期 12-15 个月、未见放缓；需求为结构性（企业服务器更新 + agentic 推理），非恐慌性抢购，供给受限下预算向基建倾斜。当日 DELL 收 <strong>$353.01（+7.5%）</strong>。下一验证点为 12-09 Barclays（David Kennedy）与 2027-02 下旬 FY27Q4 财报（首给 FY28 指引）。',
+    metrics: ['AI 订单 $602 亿 / 四季 $1,800 亿', '订单转化 12-15 个月', 'AI $220 亿 / 服务器 +235%', '股价 $353.01 +7.5%'] },
   { date: '12-01', co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker',
     title: '新任 CEO Anil Chakravarthy 交接生效（2026-12-01）',
     result: '公司 IR 与 SEC 8-K 确认，Anil Chakravarthy 于 2026-12-01 起任总裁兼 CEO 并加入董事会；Shantanu Narayen 同日转任执行董事长。过渡属内部接任，战略连续性预期较高；市场关注点转向 12-09 FY26Q4 财报与 FY27 指引中的 Freemium/AI-first 口径。',
@@ -660,8 +670,8 @@ const nextWeek = dated.filter(d => d.wk === 2).reduce((n, d) => n + d.events.len
 const tbdCount = DAYS.filter(d => d.tbd).reduce((n, d) => n + d.events.length, 0);
 const earnings = DAYS.flatMap(d => d.events).filter(e => /财报/.test(e.title)).length;
 rail.innerHTML = [
-  [thisWeek, '未来一周（11-25 ~ 12-01）'],
-  [nextWeek, '第二周（12-02 ~ 12-09）'],
+  [thisWeek, '未来一周（12-02 ~ 12-08）'],
+  [nextWeek, '第二周（12-09 ~ 12-15）'],
   [tbdCount, '窗口内待定'],
   [earnings + ' 场', '其中财报'],
 ].map(([v, l]) => `<div class="summary-rail__item"><strong>${v}</strong><span>${l}</span></div>`).join('');
