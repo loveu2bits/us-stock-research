@@ -161,7 +161,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-02（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-03（北京时间）</p>
   </div>
 </footer>
 
@@ -169,12 +169,6 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 // ===== 数据：未来两周催化剂（截至 2026-12-02 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-02', week: '本周三', wk: 1, events: [
-    { co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker', status: 'pending',
-      title: 'F3Q27 财报（iFinD 预计披露日 2026-12-02）',
-      desc: 'Q2 营收 $113.5 亿（固定汇率 +11%）超指引上限、全年上调至 $461-464 亿；Q3 指引 cRPO 约 +14%（固定汇率）是有机再加速斜率的首验，Agentforce ARR $15 亿与 AWU 环比 +97% 的延续性同步核对。',
-      metrics: ['营收 / cRPO ~+14%', '有机增速与 FY27 指引 $461-464 亿', 'Agentforce ARR / AWU'] },
-  ]},
   { date: '12-08', week: '下周二', wk: 1, events: [
     { co: '新思科技', tk: 'SNPS', link: '../SNPS/新思科技_研究.html#tracker', status: 'pending',
       title: 'FY26Q4 财报（iFinD 预计披露日 2026-12-08）',
@@ -207,6 +201,12 @@ const DAYS = [
       desc: '投资者日（10-28）后首个季度计分点：OCI 增速能否维持 100%+、FY27 capex/FCF 缺口是否守住指引；FY28H2 FCF 转正与 FY29 FCF $300 亿+ 路径的早期信号。',
       metrics: ['OCI 增速 vs 100%+', 'capex / FCF 缺口 vs 指引', 'RPO 与订单转化'] },
   ]},
+  { date: '12-17', week: '两周后（周四）', wk: 2, events: [
+    { co: '美光', tk: 'MU', link: '../MU/美光_研究.html#tracker', status: 'pending',
+      title: 'FY27Q1 财报（iFinD 预计披露日 2026-12-17）',
+      desc: 'FY27Q1 指引营收 $615±15 亿、毛利率约 86.25%（全年低点）、EPS $38.15±1.00 迎兑现；关注指引能否再上修、SCA 覆盖度向 50% 迈进，以及 12-09 CHIPS Act 回购限制解除后的资本回报节奏。',
+      metrics: ['营收 vs $615±15 亿 / 毛利率 86.25%', 'EPS vs $38.15±1.00', 'SCA 覆盖度 / HBM4 爬坡', '回购启动规模'] },
+  ]},
   { date: '窗口内待定', week: '时间未公布，两周内可能落地', tbd: true, events: [
     { co: 'Spotify', tk: 'SPOT', link: '../SPOT/Spotify_研究.html#tracker', status: 'pending',
       title: 'Audiobooks+ 新套餐 + Family / Student 新计划（原 8~9 月，已顺延至 2026 下半年）',
@@ -222,6 +222,10 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-02', co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker',
+    title: 'F3Q27 财报（美东 12-02 盘后）',
+    result: '营收 <strong>$116.3 亿</strong>（+13%，含 Informatica $4.70 亿）、订阅与支持 $111.0 亿（+14%）、cRPO <strong>$336 亿</strong>（+14%／固定汇率 +15%）兑现约 +14% 指引、GAAP/Non-GAAP 营业利润率 22.8%/36.4%、Non-GAAP EPS <strong>$4.14</strong>（+27%）；FY27 营收指引再上调至 <strong>$462.5-464 亿</strong>、Non-GAAP EPS $17.31-17.33。但 Q4 营收指引 $121.4-122.9 亿（+8-10%）低于共识约 $123.4 亿、Q4 cRPO 指引降至约 +9%（固定汇率 +10%），经营现金流同比 -29%、FCF -33%；财报后盘后跌约 9% 至 $174.9，iFinD 12-02 收 $192.37（-1.09%）、pe_ttm 16.4x、一致目标价 $225，维持买入。',
+    metrics: ['营收 $116.3 亿 / +13%', 'cRPO +14%（CC +15%）达标', 'Non-GAAP EPS $4.14 / +27%', 'Q4 cRPO 指引降至 ~+10% CC', '盘后 -9% 至 $174.9'] },
   { date: '12-01', co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker',
     title: 'FY3Q27 财报（美东 12-01 盘后 / 北京 12-02 凌晨）',
     result: '营收 <strong>$31.55 亿</strong>（+52% y/y、+15% q/q，略超指引中值 $31.5 亿）、数据中心 $26.50 亿（+75%）、Non-GAAP 毛利率 58.4%（指引 57.5%-58.5%）、Non-GAAP EPS <strong>$1.11</strong>（超共识约 $1.04）；Q4 指引营收 <strong>$39 亿 ±5%</strong>（远超约 $37.3 亿共识）、Non-GAAP EPS $1.47、Non-GAAP 毛利率 59.0%-60.0%；FY28 营收上调至约 <strong>$220 亿</strong>（+80%，较 10-06 投资者日再提约 $20 亿）。iFinD 9M 营收 $83.12 亿 / 归母 $10.36 亿 / 毛利率 52.7%（GAAP），Q3 经营现金流 $7.76 亿创纪录；财报后盘后约 -0.6%（预期已高，叠加 11-01 Lumentum 全股票收购的稀释与监管担忧）。',
