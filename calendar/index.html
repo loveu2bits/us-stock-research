@@ -127,12 +127,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
   <div class="shell">
     <div class="overview__heading">
       <div class="overview__copy">
-        <h1>催化剂日历 · 未来两周<span class="en">2026-11-25 ~ 12-09 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
+        <h1>催化剂日历 · 未来两周<span class="en">2026-12-07 ~ 12-21 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
         <p class="sub">两周窗口内的财报、监管节点与产品事件，按日期排列；「关注指标」是该事件落地时最该盯住的数字与信号。日期待定的窗口内候选单列在最后。</p>
       </div>
       <div class="overview__date">
         <span>最近更新</span>
-        <strong>2026-11-25</strong>
+        <strong>2026-12-07</strong>
       </div>
     </div>
     <div class="summary-rail" id="summary-rail"></div>
@@ -161,12 +161,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-03（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-07（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-02 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-07 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
   { date: '12-08', week: '下周二', wk: 1, events: [
@@ -201,6 +201,12 @@ const DAYS = [
       desc: '投资者日（10-28）后首个季度计分点：OCI 增速能否维持 100%+、FY27 capex/FCF 缺口是否守住指引；FY28H2 FCF 转正与 FY29 FCF $300 亿+ 路径的早期信号。',
       metrics: ['OCI 增速 vs 100%+', 'capex / FCF 缺口 vs 指引', 'RPO 与订单转化'] },
   ]},
+  { date: '12-15', week: '两周后（周二）', wk: 2, events: [
+    { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', status: 'pending',
+      title: 'PJM 2029/2030 容量拍卖（12-09~15，结果随后公布）',
+      desc: 'RBP 改期后最近的政策硬信号：2029/30 拍卖价格区间 $181.91-337.83/MW-day，连续第三次触及上限的概率与清算结果直接影响 CEG/VST 的容量收入预期；若再度短缺，PJM 或需另启兜底采购。',
+      metrics: ['RTO 清算价 vs $337.83 上限', '是否再度短缺', '对 2028+ 容量收入的边际影响'] },
+  ]},
   { date: '12-17', week: '两周后（周四）', wk: 2, events: [
     { co: '美光', tk: 'MU', link: '../MU/美光_研究.html#tracker', status: 'pending',
       title: 'FY27Q1 财报（iFinD 预计披露日 2026-12-17）',
@@ -218,6 +224,8 @@ const DAYS = [
 const NEXT = [
   { co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker', text: 'FY4Q27 财报（预计 2027-03 上旬）——Q4 指引 $39 亿 / Non-GAAP 毛利率 59%-60% 兑现、FY28 ~$220 亿路径与 Lumentum 交易交割进展' },
   { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', text: 'FY27Q4 财报（预计 2027-02 下旬）——首给 FY28 指引，Q4 营收 $563 亿 / Non-GAAP EPS $8.40 兑现度与 Vera Rubin 量产节奏' },
+  { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', text: 'PJM 6.8GW 可靠性兜底采购（RBP）结果（改期 2027-03-01 启动、2027-05-10 公布）——最终目标或在 630MW-6.8GW 间重算，影响 CEG/VST 2028+ 容量收入与签约节奏' },
+  { co: '优步', tk: 'UBER', link: '../UBER/Uber_研究.html#tracker', text: '其余自动驾驶伙伴落地（Nuro/Lucid 旧金山湾区、Wayve/Nissan 东京、WeRide 马德里/慕尼黑，2026 年底前后）与 4Q26 财报（2027-02 前后）——Zoox 已于 2026-11-16 上线 Uber App' },
 ];
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
