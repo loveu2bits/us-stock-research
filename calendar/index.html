@@ -161,12 +161,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-07（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-09（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-07 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-09 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
   { date: '12-08', week: '下周二', wk: 1, events: [
@@ -177,15 +177,15 @@ const DAYS = [
   ]},
   { date: '12-09', week: '下周三', wk: 2, events: [
     { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', status: 'pending',
-      title: 'Barclays 2026 全球科技大会（美东 12-09 13:30，David Kennedy）',
+      title: 'Barclays 2026 全球科技大会（今日 美东 12-09 13:30，David Kennedy）',
       desc: 'Q3 后第二场公开问答，与 12-01 UBS 窗口交叉核验；重点看 FY27Q4 指引 $563 亿 / Non-GAAP EPS $8.40 的兑现把握、FY28 首年指引口径与 Vera Rubin 量产节奏。',
       metrics: ['Q4 指引 $563 亿 / EPS $8.40', 'FY28 首年口径', 'Vera Rubin 量产节奏', '回购授权执行'] },
     { co: '博通', tk: 'AVGO', link: '../AVGO/博通_研究.html#tracker', status: 'pending',
-      title: 'FY26Q4 财报（iFinD 预计披露日 2026-12-09）',
+      title: 'FY26Q4 财报（今日 12-09 盘后；iFinD 预计披露日 2026-12-09）',
       desc: 'Q4 指引营收约 $348 亿（+93%）、AI 收入 $217 亿（+236%）、软件 $87 亿（+25%）迎兑现；毛利率指引续降至约 73% 是核心风险，FY27 AI 约 $1,150 亿 / FY28 约 $2,300 亿路径同步核验。',
       metrics: ['营收 vs $348 亿 / AI vs $217 亿', '毛利率 vs 73% 指引', 'FY27 AI $1,150 亿路径', 'OpenAI XPU / Tomahawk 进展'] },
     { co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker', status: 'pending',
-      title: 'FY26Q4 财报与 FY27 指引（iFinD 预计披露日 2026-12-09）',
+      title: 'FY26Q4 财报与 FY27 指引（今日 12-09 盘后；iFinD 预计披露日 2026-12-09）',
       desc: 'Q4 指引营收 $68.0-68.5 亿（中值略低于共识）；FY26 指引营收 $265.76-266.26 亿 / Non-GAAP EPS $24.45-24.50。新帅 12-01 上任后首份财报，FY27 指引的「预期重置」是决定性验证点。',
       metrics: ['营收 vs $68.0-68.5 亿', 'FY26 EPS $24.45-24.50', 'FY27 指引 / 预期重置', 'AI-first ARR +150%+ 延续'] },
   ]},
@@ -230,6 +230,10 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-08', co: '新思科技', tk: 'SNPS', link: '../SNPS/新思科技_研究.html#tracker',
+    title: 'FY26Q4 财报（FY26 全年收官）',
+    result: '营收 $26.12 亿（+16% YoY）、Non-GAAP EPS $4.42（GAAP $0.84，受 $4.02 亿无形资产摊销压制）；FY26 全年营收 $97.74 亿（+39%，含 Ansys $30.3 亿）、Non-GAAP EPS $15.43。FY27 指引营收 $111-112 亿、Non-GAAP EPS $19.04-19.12、营业利润率 ~44%、FCF ~$31 亿与投资者日一致；积压 ~$140 亿（+30 亿 QoQ）。',
+    metrics: ['EDA 有机增速 vs +8.5% / ≥13%', 'FY27 指引 $111.5 亿 / EPS $19.08', 'Design IP · AOIP 进展'] },
   { date: '12-02', co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker',
     title: 'F3Q27 财报（美东 12-02 盘后）',
     result: '营收 <strong>$116.3 亿</strong>（+13%，含 Informatica $4.70 亿）、订阅与支持 $111.0 亿（+14%）、cRPO <strong>$336 亿</strong>（+14%／固定汇率 +15%）兑现约 +14% 指引、GAAP/Non-GAAP 营业利润率 22.8%/36.4%、Non-GAAP EPS <strong>$4.14</strong>（+27%）；FY27 营收指引再上调至 <strong>$462.5-464 亿</strong>、Non-GAAP EPS $17.31-17.33。但 Q4 营收指引 $121.4-122.9 亿（+8-10%）低于共识约 $123.4 亿、Q4 cRPO 指引降至约 +9%（固定汇率 +10%），经营现金流同比 -29%、FCF -33%；财报后盘后跌约 9% 至 $174.9，iFinD 12-02 收 $192.37（-1.09%）、pe_ttm 16.4x、一致目标价 $225，维持买入。',
