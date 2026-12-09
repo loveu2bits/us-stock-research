@@ -127,12 +127,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
   <div class="shell">
     <div class="overview__heading">
       <div class="overview__copy">
-        <h1>催化剂日历 · 未来两周<span class="en">2026-12-07 ~ 12-21 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
+        <h1>催化剂日历 · 未来两周<span class="en">2026-12-10 ~ 12-24 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
         <p class="sub">两周窗口内的财报、监管节点与产品事件，按日期排列；「关注指标」是该事件落地时最该盯住的数字与信号。日期待定的窗口内候选单列在最后。</p>
       </div>
       <div class="overview__date">
         <span>最近更新</span>
-        <strong>2026-12-07</strong>
+        <strong>2026-12-10</strong>
       </div>
     </div>
     <div class="summary-rail" id="summary-rail"></div>
@@ -161,53 +161,33 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-09（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-10（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-09 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-10 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-08', week: '下周二', wk: 1, events: [
-    { co: '新思科技', tk: 'SNPS', link: '../SNPS/新思科技_研究.html#tracker', status: 'pending',
-      title: 'FY26Q4 财报（iFinD 预计披露日 2026-12-08）',
-      desc: '投资者日首次给出的 FY27 指引（营收 $111.5 亿 / Non-GAAP 营业利润率 44% / EPS $19.08）迎第一次财务兑现；核心看 EDA 有机增速能否从 Q3 的 +8.5% 提至双位数下限（≥13%），另核对 Design IP 连续三季改善与 AWS 10 亿美元 AOIP 节奏。',
-      metrics: ['EDA 有机增速 vs +8.5% / ≥13%', 'FY27 指引 $111.5 亿 / EPS $19.08', 'Design IP · AOIP 进展'] },
-  ]},
-  { date: '12-09', week: '下周三', wk: 2, events: [
-    { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', status: 'pending',
-      title: 'Barclays 2026 全球科技大会（今日 美东 12-09 13:30，David Kennedy）',
-      desc: 'Q3 后第二场公开问答，与 12-01 UBS 窗口交叉核验；重点看 FY27Q4 指引 $563 亿 / Non-GAAP EPS $8.40 的兑现把握、FY28 首年指引口径与 Vera Rubin 量产节奏。',
-      metrics: ['Q4 指引 $563 亿 / EPS $8.40', 'FY28 首年口径', 'Vera Rubin 量产节奏', '回购授权执行'] },
-    { co: '博通', tk: 'AVGO', link: '../AVGO/博通_研究.html#tracker', status: 'pending',
-      title: 'FY26Q4 财报（今日 12-09 盘后；iFinD 预计披露日 2026-12-09）',
-      desc: 'Q4 指引营收约 $348 亿（+93%）、AI 收入 $217 亿（+236%）、软件 $87 亿（+25%）迎兑现；毛利率指引续降至约 73% 是核心风险，FY27 AI 约 $1,150 亿 / FY28 约 $2,300 亿路径同步核验。',
-      metrics: ['营收 vs $348 亿 / AI vs $217 亿', '毛利率 vs 73% 指引', 'FY27 AI $1,150 亿路径', 'OpenAI XPU / Tomahawk 进展'] },
-    { co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker', status: 'pending',
-      title: 'FY26Q4 财报与 FY27 指引（今日 12-09 盘后；iFinD 预计披露日 2026-12-09）',
-      desc: 'Q4 指引营收 $68.0-68.5 亿（中值略低于共识）；FY26 指引营收 $265.76-266.26 亿 / Non-GAAP EPS $24.45-24.50。新帅 12-01 上任后首份财报，FY27 指引的「预期重置」是决定性验证点。',
-      metrics: ['营收 vs $68.0-68.5 亿', 'FY26 EPS $24.45-24.50', 'FY27 指引 / 预期重置', 'AI-first ARR +150%+ 延续'] },
-  ]},
-  { date: '12-10', week: '下周四', wk: 2, events: [
+  { date: '12-10', week: '明日（周四）', wk: 1, events: [
     { co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker', status: 'pending',
       title: 'FY2027 Q1 财报（iFinD 预计披露日 2026-12-10）',
       desc: '检验核心同店在会费提价基数退出后的真实增速（9 月单月核心同店 +7.6%），以及 FY27 capex 约 $75 亿执行、33 家开店节奏；假日季前消费动能与关税退款再投资效果同步观察。',
       metrics: ['核心同店增速 vs 6%+ 区间', 'FY27 capex ~$75 亿 / 33 家开店', '会员费剔除提价基数后增速'] },
   ]},
-  { date: '12-14', week: '两周后（周一）', wk: 2, events: [
+  { date: '12-14', week: '下周一', wk: 1, events: [
     { co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker', status: 'pending',
       title: 'FY2027 Q2 财报（iFinD 预计披露日 2026-12-14）',
       desc: '投资者日（10-28）后首个季度计分点：OCI 增速能否维持 100%+、FY27 capex/FCF 缺口是否守住指引；FY28H2 FCF 转正与 FY29 FCF $300 亿+ 路径的早期信号。',
       metrics: ['OCI 增速 vs 100%+', 'capex / FCF 缺口 vs 指引', 'RPO 与订单转化'] },
   ]},
-  { date: '12-15', week: '两周后（周二）', wk: 2, events: [
+  { date: '12-15', week: '下周二', wk: 1, events: [
     { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', status: 'pending',
       title: 'PJM 2029/2030 容量拍卖（12-09~15，结果随后公布）',
       desc: 'RBP 改期后最近的政策硬信号：2029/30 拍卖价格区间 $181.91-337.83/MW-day，连续第三次触及上限的概率与清算结果直接影响 CEG/VST 的容量收入预期；若再度短缺，PJM 或需另启兜底采购。',
       metrics: ['RTO 清算价 vs $337.83 上限', '是否再度短缺', '对 2028+ 容量收入的边际影响'] },
   ]},
-  { date: '12-17', week: '两周后（周四）', wk: 2, events: [
+  { date: '12-17', week: '下周四', wk: 2, events: [
     { co: '美光', tk: 'MU', link: '../MU/美光_研究.html#tracker', status: 'pending',
       title: 'FY27Q1 财报（iFinD 预计披露日 2026-12-17）',
       desc: 'FY27Q1 指引营收 $615±15 亿、毛利率约 86.25%（全年低点）、EPS $38.15±1.00 迎兑现；关注指引能否再上修、SCA 覆盖度向 50% 迈进，以及 12-09 CHIPS Act 回购限制解除后的资本回报节奏。',
@@ -230,6 +210,18 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-09', co: '博通', tk: 'AVGO', link: '../AVGO/博通_研究.html#tracker',
+    title: 'FY26Q4 财报（FY26 收官）',
+    result: '营收 <strong>$354.4 亿</strong>（+97%，超指引 $348 亿与共识 $348.8 亿）、Non-GAAP EPS <strong>$3.91</strong>（超共识 $3.81）、GAAP 净利 $157 亿 / EPS $3.22；AI 收入 <strong>$223 亿（+245%）</strong>、Non-GAAP 毛利率 72.6%（指引约 73%）。FY27 AI 指引由 $1,150 亿上调至 <strong>$1,250 亿</strong>，Q1 营收指引 <strong>$387 亿（+100%）</strong> / AI $260 亿，新增 <strong>$200 亿回购</strong>（至 2027 年底）；盘后涨约 4%。',
+    metrics: ['营收 vs $348 亿 / AI vs $217 亿', '毛利率 vs 73% 指引', 'FY27 AI $1,150→$1,250 亿', 'Q1 指引 $387 亿 / 回购 $200 亿'] },
+  { date: '12-09', co: 'Adobe', tk: 'ADBE', link: '../ADBE/Adobe_研究.html#tracker',
+    title: 'FY26Q4 财报与 FY27 指引',
+    result: 'Q4 营收 <strong>$68.7 亿</strong>（+11%，超指引 $68.0-68.5 亿）、Non-GAAP EPS <strong>$6.38</strong>（超指引 $6.30-6.35）、GAAP EPS $4.80；期末 ARR <strong>$281 亿（+9.5%）</strong>、RPO $233.6 亿（+12%）。但 FY2027 指引 <strong>营收 $279-281 亿（低于共识约 $290 亿）、期末 ARR 增速仅约 3%、Creative 订阅收入基本持平</strong>，FY27 Non-GAAP EPS $28.00-28.20、经营现金流约 $110 亿；新帅首份指引显著重置，评级由买入下调至持有。',
+    metrics: ['营收 vs $68.0-68.5 亿', 'FY26 EPS $24.45-24.50', 'FY27 指引 $279-281 亿 vs 共识 ~$290 亿', 'FY27 ARR 增速仅约 3%'] },
+  { date: '12-09', co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker',
+    title: 'Barclays 2026 全球科技大会（David Kennedy）',
+    result: 'CFO David Kennedy 重申 AI 服务器需求「远超生态供给」：Q3 AI 服务器出货 <strong>$220 亿</strong>、Q4 指引 <strong>$235 亿</strong>，积压由半年前约 $500 亿升至 <strong>$1,323 亿</strong>，近两季每季约 <strong>$600 亿订单</strong>；内存成本下维持利润率纪律、FY27 Non-GAAP EPS 指引 $29.68。当日 DELL 收 <strong>$354.01（+3.51%）</strong>、iFinD pe_ttm 14.2x、一致目标价 $510。下一验证点 2027-02 下旬 FY27Q4 财报（首给 FY28 指引）。',
+    metrics: ['Q3 AI 服务器 $220 亿 / Q4 $235 亿', '积压 $1,323 亿 · 每季 ~$600 亿订单', 'FY27 EPS $29.68', '$354.01 +3.51% · 目标价 $510'] },
   { date: '12-08', co: '新思科技', tk: 'SNPS', link: '../SNPS/新思科技_研究.html#tracker',
     title: 'FY26Q4 财报（FY26 全年收官）',
     result: '营收 $26.12 亿（+16% YoY）、Non-GAAP EPS $4.42（GAAP $0.84，受 $4.02 亿无形资产摊销压制）；FY26 全年营收 $97.74 亿（+39%，含 Ansys $30.3 亿）、Non-GAAP EPS $15.43。FY27 指引营收 $111-112 亿、Non-GAAP EPS $19.04-19.12、营业利润率 ~44%、FCF ~$31 亿与投资者日一致；积压 ~$140 亿（+30 亿 QoQ）。',
@@ -686,8 +678,8 @@ const nextWeek = dated.filter(d => d.wk === 2).reduce((n, d) => n + d.events.len
 const tbdCount = DAYS.filter(d => d.tbd).reduce((n, d) => n + d.events.length, 0);
 const earnings = DAYS.flatMap(d => d.events).filter(e => /财报/.test(e.title)).length;
 rail.innerHTML = [
-  [thisWeek, '未来一周（12-02 ~ 12-08）'],
-  [nextWeek, '第二周（12-09 ~ 12-15）'],
+  [thisWeek, '本周（12-10 ~ 12-16）'],
+  [nextWeek, '下周（12-17 ~ 12-23）'],
   [tbdCount, '窗口内待定'],
   [earnings + ' 场', '其中财报'],
 ].map(([v, l]) => `<div class="summary-rail__item"><strong>${v}</strong><span>${l}</span></div>`).join('');
