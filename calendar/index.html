@@ -127,12 +127,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
   <div class="shell">
     <div class="overview__heading">
       <div class="overview__copy">
-        <h1>催化剂日历 · 未来两周<span class="en">2026-12-10 ~ 12-24 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
+        <h1>催化剂日历 · 未来两周<span class="en">2026-12-11 ~ 12-24 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
         <p class="sub">两周窗口内的财报、监管节点与产品事件，按日期排列；「关注指标」是该事件落地时最该盯住的数字与信号。日期待定的窗口内候选单列在最后。</p>
       </div>
       <div class="overview__date">
         <span>最近更新</span>
-        <strong>2026-12-10</strong>
+        <strong>2026-12-11</strong>
       </div>
     </div>
     <div class="summary-rail" id="summary-rail"></div>
@@ -161,20 +161,14 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-10（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-11（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-10 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-11 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-10', week: '明日（周四）', wk: 1, events: [
-    { co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker', status: 'pending',
-      title: 'FY2027 Q1 财报（iFinD 预计披露日 2026-12-10）',
-      desc: '检验核心同店在会费提价基数退出后的真实增速（9 月单月核心同店 +7.6%），以及 FY27 capex 约 $75 亿执行、33 家开店节奏；假日季前消费动能与关税退款再投资效果同步观察。',
-      metrics: ['核心同店增速 vs 6%+ 区间', 'FY27 capex ~$75 亿 / 33 家开店', '会员费剔除提价基数后增速'] },
-  ]},
   { date: '12-14', week: '下周一', wk: 1, events: [
     { co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker', status: 'pending',
       title: 'FY2027 Q2 财报（iFinD 预计披露日 2026-12-14）',
@@ -202,6 +196,7 @@ const DAYS = [
 ];
 
 const NEXT = [
+  { co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker', text: '12 月销售数据（2027-01-06）——五周假日季（2026-11-30 ~ 2027-01-03）检验客流与非食品动能、汽油贡献回落后的核心同店成色' },
   { co: '迈威尔', tk: 'MRVL', link: '../MRVL/迈威尔_研究.html#tracker', text: 'FY4Q27 财报（预计 2027-03 上旬）——Q4 指引 $39 亿 / Non-GAAP 毛利率 59%-60% 兑现、FY28 ~$220 亿路径与 Lumentum 交易交割进展' },
   { co: '戴尔', tk: 'DELL', link: '../DELL/戴尔_研究.html#tracker', text: 'FY27Q4 财报（预计 2027-02 下旬）——首给 FY28 指引，Q4 营收 $563 亿 / Non-GAAP EPS $8.40 兑现度与 Vera Rubin 量产节奏' },
   { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', text: 'PJM 6.8GW 可靠性兜底采购（RBP）结果（改期 2027-03-01 启动、2027-05-10 公布）——最终目标或在 630MW-6.8GW 间重算，影响 CEG/VST 2028+ 容量收入与签约节奏' },
@@ -210,6 +205,10 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-10', co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker',
+    title: 'FY27Q1 财报（美东 12-10 盘后）',
+    result: '净销售额 <strong>$743.6 亿</strong>（+12.7%）、总营收 $757.7 亿、归母净利 <strong>$25.14 亿</strong>（+26%）、EPS <strong>$5.66</strong>（超共识约 $4.89）；经营利润 $29.2 亿（+19%）、会员费 $14.12 亿（+6.2%）；核心同店 ex-gas/FX +7.7%、美国 +8.3%，全球续卡率 90.0%。EPS 含税项收益 $0.47/股（SBC $0.13 + 特别股息税盾 $0.34）与 IEEPA 关税退款 $0.26/股，剔除一次性后约 $4.93、与共识相当。',
+    metrics: ['EPS vs 共识 ~$4.89（实际 $5.66，含一次性 $0.73）', '核心同店 vs 6%+（+7.7%）', '会员费增速 vs 8%（+6.2%，触发观察线）', 'FY27 capex ~$75 亿 / 开店 33 家'] },
   { date: '12-09', co: '博通', tk: 'AVGO', link: '../AVGO/博通_研究.html#tracker',
     title: 'FY26Q4 财报（FY26 收官）',
     result: '营收 <strong>$354.4 亿</strong>（+97%，超指引 $348 亿与共识 $348.8 亿）、Non-GAAP EPS <strong>$3.91</strong>（超共识 $3.81）、GAAP 净利 $157 亿 / EPS $3.22；AI 收入 <strong>$223 亿（+245%）</strong>、Non-GAAP 毛利率 72.6%（指引约 73%）。FY27 AI 指引由 $1,150 亿上调至 <strong>$1,250 亿</strong>，Q1 营收指引 <strong>$387 亿（+100%）</strong> / AI $260 亿，新增 <strong>$200 亿回购</strong>（至 2027 年底）；盘后涨约 4%。',
@@ -678,7 +677,7 @@ const nextWeek = dated.filter(d => d.wk === 2).reduce((n, d) => n + d.events.len
 const tbdCount = DAYS.filter(d => d.tbd).reduce((n, d) => n + d.events.length, 0);
 const earnings = DAYS.flatMap(d => d.events).filter(e => /财报/.test(e.title)).length;
 rail.innerHTML = [
-  [thisWeek, '本周（12-10 ~ 12-16）'],
+  [thisWeek, '本周（12-11 ~ 12-16）'],
   [nextWeek, '下周（12-17 ~ 12-23）'],
   [tbdCount, '窗口内待定'],
   [earnings + ' 场', '其中财报'],
