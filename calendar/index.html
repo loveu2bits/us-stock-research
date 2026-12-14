@@ -161,24 +161,18 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-11（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-15（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-11 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-15 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-14', week: '下周一', wk: 1, events: [
-    { co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker', status: 'pending',
-      title: 'FY2027 Q2 财报（iFinD 预计披露日 2026-12-14）',
-      desc: '投资者日（10-28）后首个季度计分点：OCI 增速能否维持 100%+、FY27 capex/FCF 缺口是否守住指引；FY28H2 FCF 转正与 FY29 FCF $300 亿+ 路径的早期信号。',
-      metrics: ['OCI 增速 vs 100%+', 'capex / FCF 缺口 vs 指引', 'RPO 与订单转化'] },
-  ]},
-  { date: '12-15', week: '下周二', wk: 1, events: [
+  { date: '12-22', week: '下周一（4pm ET 后）', wk: 1, events: [
     { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', status: 'pending',
-      title: 'PJM 2029/2030 容量拍卖（12-09~15，结果随后公布）',
-      desc: 'RBP 改期后最近的政策硬信号：2029/30 拍卖价格区间 $181.91-337.83/MW-day，连续第三次触及上限的概率与清算结果直接影响 CEG/VST 的容量收入预期；若再度短缺，PJM 或需另启兜底采购。',
+      title: 'PJM 2029/2030 容量拍卖结果公布（投标 12-09~15 已结束）',
+      desc: '投标窗口 12-09~15 已关闭，PJM 预计 12-22 16:00 ET 后公布结果；价格区间 $181.91-337.83/MW-day，连续第三次触及上限的概率与清算结果直接影响 CEG/VST 的容量收入预期；若再度短缺，PJM 或需另启兜底采购。',
       metrics: ['RTO 清算价 vs $337.83 上限', '是否再度短缺', '对 2028+ 容量收入的边际影响'] },
   ]},
   { date: '12-17', week: '下周四', wk: 2, events: [
@@ -205,6 +199,14 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-14', co: '甲骨文', tk: 'ORCL', link: '../ORCL/甲骨文_研究.html#tracker',
+    title: 'FY2027 Q2 财报（2026-12-14）',
+    result: '营收 <strong>$221.0 亿</strong>（+38%，超共识约 $213 亿）超指引近 $10 亿；云收入 $143 亿（+80%，IaaS $100 亿 +146%）、Non-GAAP EPS <strong>$2.04</strong>（超共识 $1.89，含 Ampere 出售税前收益 $27 亿）；Q3 指引营收 +36-40%、云 +75-81%、Non-GAAP EPS $2.03-2.11，FY27 营收 &gt;$900 亿 / EPS &gt;$8.10 维持。RPO <strong>$6,380 亿</strong>（+22% y/y，环比 -$260 亿/-3.9%，低于 StreetAccount $6,918 亿共识）；Q2 FCF -$244 亿（capex $308 亿提前交付），H2 FY27 FCF 指引 -$50 亿，FY27 capex $900-950 亿/净现金支出 ~$700 亿不变。',
+    metrics: ['营收 $221.0 亿 vs $213 亿', '云 $143 亿（IaaS +146%）/ EPS $2.04', 'RPO $6,380 亿（环比 -3.9%）', 'Q2 FCF -$244 亿 / FY27 capex $900-950 亿维持'] },
+  { date: '12-10', co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker',
+    title: 'ERCOT 大负荷审计报告（2026-12-10）',
+    result: 'ERCOT 按州长 8-03 指令发布 Batch Zero 审计：344 个大负荷项目 <strong>~180.1 GW</strong> 通过资格核验，18 个项目（~11.2 GW）被取消资格；尚未逐项目点名（预计 12-14 前通知各 TSP/ILLE）。对 CEG 含义：德州新增大负荷并网通道更清晰但 Batch Zero 仍需 2027-01 开始研究、时间表下周披露——ERCOT 侧需求侧核验落地，短期不改变签约节奏，继续看 PJM 12-22 容量拍卖结果与 2027 RBP。',
+    metrics: ['合格 344 项 / ~180.1 GW', '取消 18 项 / ~11.2 GW', '逐项目名单待 12-14 前通知'] },
   { date: '12-10', co: '好市多', tk: 'COST', link: '../COST/好市多_研究.html#tracker',
     title: 'FY27Q1 财报（美东 12-10 盘后）',
     result: '净销售额 <strong>$743.6 亿</strong>（+12.7%）、总营收 $757.7 亿、归母净利 <strong>$25.14 亿</strong>（+26%）、EPS <strong>$5.66</strong>（超共识约 $4.89）；经营利润 $29.2 亿（+19%）、会员费 $14.12 亿（+6.2%）；核心同店 ex-gas/FX +7.7%、美国 +8.3%，全球续卡率 90.0%。EPS 含税项收益 $0.47/股（SBC $0.13 + 特别股息税盾 $0.34）与 IEEPA 关税退款 $0.26/股，剔除一次性后约 $4.93、与共识相当。',
@@ -531,8 +533,8 @@ const HISTORY = [
     metrics: ['审理进展与裁决', '和解范围是否扩大', '对运营/品牌的潜在影响'] },
   { date: '09-15~17', co: 'Salesforce', tk: 'CRM', link: '../CRM/Salesforce_研究.html#tracker',
     title: 'Dreamforce 大会 + 投资者日（美东 09-15~17）',
-    result: '发布 <strong>AIforce</strong> 界面层（Claudeforce + Slackforce + Agentforce Coworker，用户可在 Claude/Slack/Lightning 中调用 Salesforce，Headless 360 更名整合进 AIforce）；Edition 简化为 Core/Advanced/Max（$195/$395/$550，2026-09 生效）；重申 FY30「Rule of 50」与 $630 亿营收目标并量化高端版升级（每转化 1% 存量用户约 +$1 亿收入）；Agentforce Coworker 发布首 35 天激活 10 万用户。Fin（Intercom）收购提前至 09-10 完成。',
-    metrics: ['Headless/AIforce 定价（Core/Adv/Max）', 'FY30「Rule of 50」重申', 'Claudeforce 客户采用'] },
+    result: '发布 <strong>AIforce</strong> 界面层（Claudeforce + Slackforce + Agentforce Coworker，用户可在 Slack/Lightning 等渠道中调用 Salesforce，Headless 360 更名整合进 AIforce）；Edition 简化为 Core/Advanced/Max（$195/$395/$550，2026-09 生效）；重申 FY30「Rule of 50」与 $630 亿营收目标并量化高端版升级（每转化 1% 存量用户约 +$1 亿收入）；Agentforce Coworker 发布首 35 天激活 10 万用户。Fin（Intercom）收购提前至 09-10 完成。',
+    metrics: ['Headless/AIforce 定价（Core/Adv/Max）', 'FY30「Rule of 50」重申', 'AIforce 客户采用'] },
   { date: '09-09', co: '苹果', tk: 'AAPL', link: '../AAPL/苹果_研究.html#tracker',
     title: '秋季发布会（CEO 特纳斯首次登台）',
     result: '发布首款折叠屏 <strong>iPhone Duo</strong>（$1,999）+ iPhone 18 Pro/Pro Max（2nm A20 Pro，起售价上调 $100 至 $1,199/$1,299）+ AirPods 5 / Watch S12/Ultra 4；标准版 iPhone 18 缺席，Duo 10-16 预购/10-23 发售。Pro 首周末交货周期同比持平、备货 +18%（大摩——需求强于预期信号），运营商以旧换新补贴提至 $1,200 对冲提价。',
