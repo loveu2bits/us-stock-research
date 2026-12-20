@@ -127,7 +127,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
   <div class="shell">
     <div class="overview__heading">
       <div class="overview__copy">
-        <h1>催化剂日历 · 未来两周<span class="en">2026-12-11 ~ 12-24 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
+        <h1>催化剂日历 · 未来两周<span class="en">2026-12-21 ~ 2027-01-04 · 取自各公司研究页跟踪面板 · 每条附重点关注指标</span></h1>
         <p class="sub">两周窗口内的财报、监管节点与产品事件，按日期排列；「关注指标」是该事件落地时最该盯住的数字与信号。日期待定的窗口内候选单列在最后。</p>
       </div>
       <div class="overview__date">
@@ -156,12 +156,12 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-19（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-21（北京时间）</p>
   </div>
 </footer>
 
 <script>
-// ===== 数据：未来两周催化剂（截至 2026-12-18 校验）=====
+// ===== 数据：未来两周催化剂（截至 2026-12-21 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
   { date: '12-22', week: '下周一（4pm ET 后）', wk: 1, events: [
@@ -188,6 +188,10 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-18', co: '迪士尼', tk: 'DIS', link: '../DIS/迪士尼_研究.html#tracker',
+    title: '《复仇者联盟：末日》上映/首周末票房（2026-12-18）',
+    result: '首周末北美 <strong>$3.65 亿</strong>（史上最高开画，超《蜘蛛侠：崭新之日》$3.60 亿）、全球 <strong>$9.75 亿</strong>（史上第2，仅次《终局之战》$12.2 亿），海外 $6.10 亿（迪士尼/Comscore 口径）；IP 号召力兑现。但口碑分化（烂番茄影评 41%、CinemaScore B），后劲/腿部待后续观察。',
+    metrics: ['北美首周末 $3.65 亿（史上第1）', '全球首周末 $9.75 亿（史上第2）', '海外 $6.10 亿', 'RT 41% / CinemaScore B（口碑分化）'] },
   { date: '12-17', co: '美光', tk: 'MU', link: '../MU/美光_研究.html#tracker',
     title: 'FY27Q1 财报（2026-12-17 盘后）',
     result: '营收 <strong>$636.1 亿</strong>（+366% y/y，指引 $615±15 亿）超指引上限；Non-GAAP 毛利率 <strong>87.0%</strong>（GAAP 86.7%）、Non-GAAP EPS <strong>$39.93</strong>（指引 $38.15±1.00，GAAP $41.19）；经营现金流 $482.5 亿、调整后 FCF $365.2 亿。Q2 指引营收 <strong>$680±15 亿</strong>、毛利率约 87%、Non-GAAP EPS <strong>$43.50±1.00</strong> 继续上修；管理层称 2027 HBM 已全部售罄、供给紧张延续至 2028。iFinD 2026-12-17 快照尚未入库 Q1（FY26 年度口径仍为营收 $1,331.9 亿/毛利率 80.7%），当日收 $859.81、pe_ttm 12.96x。',
