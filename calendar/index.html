@@ -156,7 +156,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 
 <footer class="site-footer">
   <div class="shell">
-    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-21（北京时间）</p>
+    <p>日历随各公司研究页跟踪面板同步更新 · 数据来源：公司财报及公开披露 · 公开研究资料整理<br>仅作研究学习用途，不构成投资建议<br>最近更新：2026-12-23（北京时间）</p>
   </div>
 </footer>
 
@@ -164,12 +164,6 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(
 // ===== 数据：未来两周催化剂（截至 2026-12-21 校验）=====
 // link 相对 calendar/ 目录；#tracker 锚点直达研究页跟踪面板
 const DAYS = [
-  { date: '12-22', week: '下周一（4pm ET 后）', wk: 1, events: [
-    { co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker', status: 'pending',
-      title: 'PJM 2029/2030 容量拍卖结果公布（投标 12-09~15 已结束）',
-      desc: '投标窗口 12-09~15 已关闭，PJM 预计 12-22 16:00 ET 后公布结果；价格区间 $181.91-337.83/MW-day，连续第三次触及上限的概率与清算结果直接影响 CEG/VST 的容量收入预期；若再度短缺，PJM 或需另启兜底采购。',
-      metrics: ['RTO 清算价 vs $337.83 上限', '是否再度短缺', '对 2028+ 容量收入的边际影响'] },
-  ]},
   { date: '窗口内待定', week: '时间未公布，两周内可能落地', tbd: true, events: [
     { co: 'Spotify', tk: 'SPOT', link: '../SPOT/Spotify_研究.html#tracker', status: 'pending',
       title: 'Audiobooks+ 新套餐 + Family / Student 新计划（原 8~9 月，已顺延至 2026 下半年）',
@@ -188,6 +182,10 @@ const NEXT = [
 
 // ===== 历史催化（已发生，新条目加在数组开头）=====
 const HISTORY = [
+  { date: '12-22', co: '星座能源', tk: 'CEG', link: '../CEG/星座能源_研究.html#tracker',
+    title: 'PJM 2029/2030 容量拍卖结果公布（投标 12-09~15 已结束）',
+    result: 'RTO 统一清算价 <strong>$337.83/MW-day</strong>（触及价格上限），清出 131,466 MW UCAP；较可靠性需求缺口 <strong>16,313 MW</strong>（2028/29 为 6,831 MW），实际储备裕度 7.1% vs 目标 20.4%，连续第三次触顶且缺口扩大。新增/增容 1,343.7 MW，清算总额约 $162 亿。对 CEG 容量收入预期偏正面但凸显 PJM 供给紧张；iFinD 2026-12-22 快照 pe_ttm 22.5x。',
+    metrics: ['RTO 清算价 $337.83/MW-day（触顶）', '缺口 16,313 MW / 储备裕度 7.1%（目标 20.4%）', '新增/增容 1,343.7 MW'] },
   { date: '12-18', co: '迪士尼', tk: 'DIS', link: '../DIS/迪士尼_研究.html#tracker',
     title: '《复仇者联盟：末日》上映/首周末票房（2026-12-18）',
     result: '首周末北美 <strong>$3.65 亿</strong>（史上最高开画，超《蜘蛛侠：崭新之日》$3.60 亿）、全球 <strong>$9.75 亿</strong>（史上第2，仅次《终局之战》$12.2 亿），海外 $6.10 亿（迪士尼/Comscore 口径）；IP 号召力兑现。但口碑分化（烂番茄影评 41%、CinemaScore B），后劲/腿部待后续观察。',
